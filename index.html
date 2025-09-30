@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Python Full Notes</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #f4f4f9, #e9ecef);
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            padding: 20px;
+            max-width: 950px;
+            margin: auto;
+        }
+        header {
+            background: linear-gradient(90deg, #2b2d42, #1e213a);
+            color: white;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        header p {
+            margin: 5px 0 0;
+            font-size: 1.1rem;
+            opacity: 0.8;
+        }
+        .note {
+            background: white;
+            margin-bottom: 15px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            transition: transform 0.2s ease-in-out;
+        }
+        .note:hover {
+            transform: translateY(-3px);
+        }
+        .note h2 {
+            margin: 0;
+            padding: 18px;
+            background: linear-gradient(90deg, #8d99ae, #6c757d);
+            color: white;
+            cursor: pointer;
+            font-size: 18px;
+            letter-spacing: 0.5px;
+        }
+        .note h2:hover {
+            background: linear-gradient(90deg, #6c757d, #495057);
+        }
+        .note-content {
+            display: none;
+            padding: 20px;
+            font-size: 16px;
+            line-height: 1.7;
+            background: #fafafa;
+        }
+        .note-content code {
+            background-color: #282c34;
+            color: #f8f8f2;
+            padding: 3px 6px;
+            border-radius: 5px;
+            font-family: Consolas, monospace;
+            font-size: 0.95rem;
+        }
+        pre code {
+            display: block;
+            background: #1e1e1e;
+            color: #dcdcdc;
+            padding: 12px;
+            border-radius: 8px;
+            overflow-x: auto;
+            font-size: 0.95rem;
+            margin: 10px 0;
+        }
+        .note-content ul {
+            padding-left: 20px;
+        }
+        .note-content li {
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Python Full Notes</h1>
+        <p>Beginner to Advanced Python Topics – All in One</p>
+    </header>
+
+    <div class="container">
+        <!-- Introduction -->
+        <div class="note">
+            <h2 onclick="toggleNote(this)">1. Introduction to Python</h2>
+            <div class="note-content">
+                <p>Python is a high-level, interpreted, and general-purpose programming language. It emphasizes
+                    readability and productivity.</p>
+                <p><b>Features:</b></p>
+                <ul>
+                    <li>Simple, easy-to-learn syntax</li>
+                    <li>Interpreted (no compilation needed)</li>
+                    <li>Dynamically typed</li>
+                    <li>Supports OOP, functional, and procedural paradigms</li>
+                    <li>Huge standard library and third-party ecosystem</li>
+                </ul>
+                <p><b>Hello World:</b></p>
+                <code>print("Hello, World!")</code>
+            </div>
+        </div>
+
+        <!-- Variables -->
+        <div class="note">
+            <h2 onclick="toggleNote(this)">2. Variables and Data Types</h2>
+            <div class="note-content">
+                <p>Python variables are created when first assigned. No explicit type declaration is required.</p>
+                <p><b>Examples:</b></p>
+                <code>x = 10  # int</code><br>
+                <code>name = "Alice"  # str</code><br>
+                <code>pi = 3.14  # float</code><br>
+                <code>is_active = True  # bool</code>
+                <p><b>Core Data Types:</b> int, float, str, bool, list, tuple, set, dict, None</p>
+                <p><b>Type Casting:</b> <code>int("5")</code>, <code>str(10)</code></p>
+            </div>
+        </div>
+
+        <!-- Operators -->
+        <div class="note">
+            <h2 onclick="toggleNote(this)">3. Operators</h2>
+            <div class="note-content">
+                <p><b>Types of Operators:</b></p>
+                <ul>
+                    <li>Arithmetic: <code>+, -, *, /, //, %, **</code></li>
+                    <li>Comparison: <code>==, !=, >, <, >=, <=</code></li>
+                    <li>Logical: <code>and, or, not</code></li>
+                    <li>Assignment: <code>=, +=, -=, *=, /=</code></li>
+                    <li>Membership: <code>in, not in</code></li>
+                    <li>Identity: <code>is, is not</code></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Beginner -->
+        <div class="note">
+            <h2 onclick="toggleNote(this)">4. Beginner: Fundamentals</h2>
+            <div class="note-content">
+                <ul>
+                    <li><b>Control Flow:</b> <code>if, elif, else</code></li>
+                    <li><b>Loops:</b> <code>for</code>, <code>while</code>, <code>break</code>, <code>continue</code>
+                    </li>
+                    <li><b>Collections:</b>
+                        <ul>
+                            <li>List: <code>fruits = ["apple", "banana"]</code></li>
+                            <li>Tuple: <code>coords = (10, 20)</code></li>
+                            <li>Set: <code>unique = {1, 2, 3}</code></li>
+                            <li>Dict: <code>person = {"name": "Bob", "age": 25}</code></li>
+                        </ul>
+                    </li>
+                    <li><b>Functions:</b>
+                        <code>
+                            def greet(name):
+                                return f"Hello {name}"
+                        </code>
+                    </li>
+                    <li><b>Exception Handling:</b>
+                        <code>
+                            try:
+                                x = 10 / 0
+                            except ZeroDivisionError:
+                                print("Cannot divide by zero")
+                            finally:
+                                print("Done")
+                        </code>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Intermediate -->
+        <div class="note">
+            <h2 onclick="toggleNote(this)">5. Intermediate: Enhancing Code</h2>
+            <div class="note-content">
+                <ul>
+                    <li><b>List Comprehension:</b> <code>[x**2 for x in range(5)]</code></li>
+                    <li><b>Lambda:</b> <code>square = lambda x: x**2</code></li>
+                    <li><b>*args, **kwargs</b> for flexible functions</li>
+                    <li><b>Generators:</b> <code>yield</code> for memory efficiency</li>
+                    <li><b>Decorators:</b> Functions that modify other functions</li>
+                    <li><b>File Handling:</b> <code>with open("file.txt") as f: data = f.read()</code></li>
+                    <li><b>Regex:</b> <code>import re; re.match(r"[0-9]+", "123abc")</code></li>
+                    <li><b>OOP:</b> Classes, inheritance, polymorphism</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Advanced -->
+        <div class="note">
+            <h2 onclick="toggleNote(this)">6. Advanced: Deep Dive</h2>
+            <div class="note-content">
+                <ul>
+                    <li>Async: <code>async def main(): await asyncio.sleep(1)</code></li>
+                    <li>Threading & Multiprocessing for parallelism</li>
+                    <li>Metaclasses & Descriptors</li>
+                    <li>Networking with <code>socket</code> and APIs</li>
+                    <li>Databases: SQLite, PostgreSQL with <code>sqlite3</code> or <code>SQLAlchemy</code></li>
+                    <li>Serialization: <code>json</code>, <code>pickle</code></li>
+                    <li>GUI: Tkinter, PyQt</li>
+                    <li>Packaging: <code>pip install mypackage</code></li>
+                    <li>Performance: <code>cProfile</code>, memory optimization</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Projects -->
+        <div class="note">
+            <h2 onclick="toggleNote(this)">7. Beyond Core: Real‑World Projects</h2>
+            <div class="note-content">
+                <ul>
+                    <li>Web Scraping: <code>requests</code>, BeautifulSoup, Selenium</li>
+                    <li>Automation: auto email sender, file renamer</li>
+                    <li>APIs & Chatbots: Flask API, Telegram Bot</li>
+                    <li>Computer Vision: OpenCV</li>
+                    <li>Web Apps: Flask, Django, FastAPI</li>
+                    <li>Dashboards: Streamlit, Dash</li>
+                    <li>Games: Pygame, Turtle graphics</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Libraries -->
+        <div class="note">
+            <h2 onclick="toggleNote(this)">8. Popular Python Libraries</h2>
+            <div class="note-content">
+                <ul>
+                    <li><b>Data Analysis:</b> NumPy, pandas</li>
+                    <li><b>Data Visualization:</b> Matplotlib, Seaborn</li>
+                    <li><b>Machine Learning:</b> Scikit-learn, TensorFlow, PyTorch</li>
+                    <li><b>Web:</b> Flask, Django, FastAPI</li>
+                    <li><b>Automation:</b> Selenium, PyAutoGUI</li>
+                    <li><b>Others:</b> Requests, Pillow (image), OpenCV (vision)</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Interview -->
+        <div class="note">
+            <h2 onclick="toggleNote(this)">9. Interview Prep: Common Questions</h2>
+            <div class="note-content">
+                <ul>
+                    <li>Difference between list and tuple?</li>
+                    <li>Deep copy vs Shallow copy?</li>
+                    <li>Mutable vs Immutable objects?</li>
+                    <li>How does Python handle memory?</li>
+                    <li>Explain GIL (Global Interpreter Lock).</li>
+                    <li>Difference between <code>is</code> and <code>==</code>?</li>
+                    <li>What are decorators and generators?</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function toggleNote(element) {
+            const content = element.nextElementSibling;
+            content.style.display = content.style.display === 'block' ? 'none' : 'block';
+        };
+    </script>
+</body>
+</html>
